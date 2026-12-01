@@ -89,18 +89,6 @@ A script using `confluent-kafka` that reads the parquet file, filters it to Bron
 - How Kafka works as a message queue between a producer and a consumer, including listeners and topics.
 - How to debug services using pod status, logs, and port-forwarding.
 
-## Screenshots
-
-![All pods running](screenshots/01-pods-running.png)
-
-![Kubernetes services](screenshots/02-services.png)
-
-![Producer streaming trips to Kafka](screenshots/03-producer-output.png)
-
-![Node and relationship counts in Neo4j](screenshots/04-graph-counts.png)
-
-![Graph view in Neo4j Browser](screenshots/05-graph-view.png)
-
 ---
 
 Code is not included because this was a graded course assignment.
