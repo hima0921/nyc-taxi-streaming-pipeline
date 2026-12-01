@@ -44,8 +44,8 @@ Minikube with the Docker driver, running on Windows through WSL2 Ubuntu. The clu
 
 - **ZooKeeper:** a Deployment and a ClusterIP Service on port 2181.
 - **Kafka:** a Deployment and a Service with two listeners:
-  - `PLAINTEXT://localhost:9092` for clients outside the cluster (through `kubectl port-forward`)
-  - `PLAINTEXT_INTERNAL://kafka-service:29092` for pods inside the cluster
+  - an external listener at `localhost:9092` for clients outside the cluster (through `kubectl port-forward`)
+  - an internal listener at `kafka-service:29092` for pods inside the cluster
 
   It is a single broker with replication factor 1 and topic auto-creation turned on.
 - **Neo4j:** installed with the official Helm chart in standalone mode. The password, the GDS plugin, and small heap and page cache settings are all set through the Helm values.
